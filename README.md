@@ -8,7 +8,7 @@ One profile. Multiple applications. A browser extension (Chrome, Edge, Brave) th
 
 ## Use
 Click the icon, set a master password, fill in a profile, open a form, **Scan this page**, check the matches, then fill.
-To try `test-form.html`, enable "Allow access to file URLs" in the extension's details.
+To try `smart_apply_application_demo.html`, enable "Allow access to file URLs" in the extension's details.
 
 ## Privacy
 Profiles are encrypted (AES-GCM, PBKDF2) and kept only on your device. Nothing is sent anywhere. Closing the popup locks it.
