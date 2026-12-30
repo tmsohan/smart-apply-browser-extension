@@ -146,11 +146,11 @@ For multi-page applications, repeat the scanning and filling process on each pag
 
 ### 6.4 Testing Safely
 
-The project includes `test-form.html`, a practice form for testing the extension.
+The project includes `smart_apply_application_demo.html`, a practice form for testing the extension.
 
 1. Open the extension's **Details** page.
 2. Enable **Allow access to file URLs**.
-3. Open `test-form.html` in your browser.
+3. Open `smart_apply_application_demo.html` in your browser.
 4. Use fake applicant information to test autofill.
 
 Never use real applicant information when testing.
@@ -183,7 +183,7 @@ Never use real applicant information when testing.
 | `popup.html` | Layout of the extension popup. |
 | `popup.js` | Profile management, encryption, image resizing, and popup functionality. |
 | `content.js` | Detects form fields, matches profile information, and fills fields. |
-| `test-form.html` | Practice form for testing autofill functionality. |
+| `smart_apply_application_demo.html` | Practice form for testing autofill functionality. |
 | `README.md` | Project documentation. |
 | `LICENSE` | MIT License information. |
 
@@ -514,13 +514,13 @@ https://github.com/tmsohan/smart-apply-browser-extension
 
 ### ৬.৪ নিরাপদে পরীক্ষা করা
 
-প্রজেক্টের সঙ্গে `test-form.html` নামে একটি Practice Form রয়েছে।
+প্রজেক্টের সঙ্গে `smart_apply_application_demo.html` নামে একটি Practice Form রয়েছে।
 
 ১. Extension-এর **Details** পেজ খুলুন।
 
 ২. **Allow access to file URLs** চালু করুন।
 
-৩. ব্রাউজারে `test-form.html` খুলুন।
+৩. ব্রাউজারে `smart_apply_application_demo.html` খুলুন।
 
 ৪. পরীক্ষার জন্য কাল্পনিক আবেদনকারীর তথ্য ব্যবহার করুন।
 
@@ -557,7 +557,7 @@ https://github.com/tmsohan/smart-apply-browser-extension
 | `popup.html` | Extension Popup-এর Layout তৈরি করে। |
 | `popup.js` | প্রোফাইল ব্যবস্থাপনা, এনক্রিপশন, ছবি রিসাইজ এবং Popup-এর কার্যক্রম পরিচালনা করে। |
 | `content.js` | ফরমের ফিল্ড শনাক্ত করে, প্রোফাইলের তথ্যের সঙ্গে মিলিয়ে পূরণ করে। |
-| `test-form.html` | Autofill পরীক্ষা করার Practice Form। |
+| `smart_apply_application_demo.html` | Autofill পরীক্ষা করার Practice Form। |
 | `README.md` | প্রজেক্টের ডকুমেন্টেশন। |
 | `LICENSE` | MIT License-এর তথ্য। |
 
