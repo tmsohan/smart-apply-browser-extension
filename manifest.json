@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Apply - Job Autofill",
+  "version": "0.1.0",
+  "description": "One profile. Multiple applications. Fill job forms after you review them.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "action": { "default_popup": "popup.html" }
+}

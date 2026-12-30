@@ -1,0 +1,28 @@
+<!doctype html><meta charset="utf-8">
+<style>
+:root{color-scheme:light dark;--bg:#f3f8f6;--fg:#10263a;--line:#9bb8ae;--accent:#0b6b50;--field:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1f24;--fg:#e6f1ee;--line:#3d5c58;--accent:#3fbf95;--field:#172c31}}
+body{width:340px;margin:0;padding:12px;background:var(--bg);color:var(--fg);font:13px system-ui,"Noto Sans Bengali",sans-serif}
+h1{font-size:18px;margin:0 0 8px;border-bottom:3px double var(--accent)}
+input,select,button{font:inherit;padding:5px;border:1px solid var(--line);border-radius:3px;background:var(--field);color:var(--fg);box-sizing:border-box}
+button{cursor:pointer}.main{background:var(--accent);color:var(--bg);width:100%;margin:8px 0}
+label{display:block;margin:5px 0}label input:not([type=checkbox]){width:100%}
+summary{cursor:pointer;font-weight:600;padding:5px 0}[hidden]{display:none}
+</style>
+<h1>Smart Apply</h1>
+<div id="lock">
+  <label>Master password (8+ characters)<input id="pw" type="password"></label>
+  <button id="unlock" class="main">Unlock or create</button>
+  <p>A forgotten password cannot be recovered.</p>
+</div>
+<div id="app" hidden>
+  <select id="who"></select> <button id="add">New</button> <button id="del">Delete</button>
+  <button id="scan" class="main">Scan this page</button>
+  <div id="review"></div>
+  <button id="fill" class="main" hidden>Fill ticked fields</button>
+  <div id="fields"></div>
+  <button id="copy">Copy present address to permanent</button>
+  <button id="wipe">Erase all data</button>
+</div>
+<p id="msg" role="status"></p>
+<script src="popup.js"></script>
